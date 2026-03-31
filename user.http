@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:8080
+
+### Health Check
+GET {{baseUrl}}/
+Accept: application/json
+
+
+### Create User
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "name": "Ali",
+  "email": "ali@test.com"
+}
+
+
+### Get All Users
+GET {{baseUrl}}/users
+Accept: application/json
+
+
+### Get User By ID
+GET {{baseUrl}}/users/1
+Accept: application/json
+
+
+### Delete User
+DELETE {{baseUrl}}/users/1
+Accept: application/json
